@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css">
+  <style>
+      /*Header Section*/
+    .header-container {
+      background-color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      flex-wrap: wrap;
+    }
+
+    .left-section,.right-section {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    label {
+      margin: 0;
+    }
+
+    label:hover {
+      color: rgb(225, 61, 61);
+    }
+     /* Nav Links*/
+    section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: white;
+      margin-top: 10px;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      color: rgb(225, 61, 61);
+    }
+
+    .nav-links a:hover {
+      color: darkblue;
+    }
+    button{
+        border-radius: 50px;
+        border: 2px solid rgb(225, 61, 61);
+        background: none;
+        color:white;
+        padding: 8px 16px;
+        background-color: black;
+    }
+    button:hover{
+        color:darkblue;
+    }
+     /* Banner Section*/
+   .headline{
+      position: absolute;
+      top: 45%;
+      left: 30%;
+      text-decoration: none;
+      color: white;
+      font-size: 30px;
+      text-align: center;
+    padding-left: 200px;
+    margin-top: -30px;
+    }
+    .container h2{
+      position: absolute;
+      left: 30%;
+      top: 30%;
+      text-decoration: none;
+      color: black;
+      background-color: white;
+      font-weight: bolder;
+      text-align: center;
+    }
+/* Property Types Section */
+  
+.property-types {
+  margin-bottom: 40px;
+  padding-left: 500px;
+}
+
+.type-btn {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  color: #000;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-right: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.type-btn.active {
+  background-color: #ff5722;
+  color: #fff;
+  border: none;
+}
+
+
+/*Properties*/
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.property-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+  background-color: whitesmoke;
+  flex: 0 1 calc(33.333% - 30px); 
+}
+
+.property-card img {
+  width: 90%;
+  height: 200px;
+  margin-bottom: 10px;
+  padding: 20px 20px;
+  padding-right: 75px;
+  object-fit: cover;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.badge {
+  display: inline-block;
+  background: #ffe5db;
+  color: #ff5722;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.price {
+  color: #e74c3c;
+  font-weight: bold;
+  font-size: 18px;
+  margin: 10px ;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.details {
+  font-size: 13px;
+  color: #555;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.visit-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #000;
+  border: 2px soild black;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 6px;
+}
+/* Page Section */
+.pagesection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0px;
+  padding-left:650px;
+}
+
+.page-btn {
+  background: none;
+  background-color: black;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 50%;
+  margin: 0 5px;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <!-- Left Section -->
+      <div class="left-section">
+        <label for="email"><i class="fas fa-envelope"></i></label>
+        <input type="email" id="email" name="email" placeholder="example@example.com">
+        <label for="address"><i class="fa-solid fa-map"></i> KPHB Near Metro Station</label>
+      </div>
+
+      <!-- Right Section -->
+      <div class="right-section">
+        <label for="facebook"><i class="fa-brands fa-facebook"></i></label>
+        <label for="twitter"><i class="fa-brands fa-twitter"></i></label>
+        <label for="linkedin"><i class="fa-brands fa-linkedin"></i></label>
+        <label for="instagram"><i class="fa-brands fa-instagram"></i></label>
+      </div>
+    </div>
+  </header>
+  <section>
+    <h1>Villa</h1>
+
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="properties.html">Properties</a>
+      <a href="propertydetails.html">Property Details</a>
+      <a href="contactus.html">Contact Us</a>
+      <button ><i class="fa-solid fa-calendar-days"></i>Schedule a Visit</button>
+    </div>
+  </section>
+
+   <!--  Properties Banner Section -->
+  <section>
+    <div class="container">
+      <h2 style="position: absolute; left: 45%; top: 30%; text-decoration: none; color: black; background-color: white;text-align:center;">Home/Properties</h2>
+      <div class="headline"><h1>        PROPERTIES</h1>
+      </div>
+        <img class="banner" src="assets/page-heading-bg.jpg"alt="banner" style="width: 1500px;height:350px;padding-right: 10px;">
+
+       </div>
+       </section>
+       <!-- Property Types Section -->
+     <section>
+        <div class="deal-info">
+      <div class="property-types">
+        <button class="type-btn active">Show All</button>
+        <button class="type-btn" style="background-color: black;color: white; ">Apartment</button>
+        <button class="type-btn" style="background-color: black;color: white;">Villa House</button>
+        <button class="type-btn" style="background-color: black; color: white;">Penthouse</button>
+      </div>
+      </section>
+      
+      <!-- Properties Section -->
+
+  <section class="property-grid" style="text-align: center;">
+  <div class="cards-container">
+    <div class="property-card">
+      <img src="assets/property-01.jpg" alt="Property 1">
+      <div class="card-body">
+        <div class="card-top">
+        <span class="badge">Luxury Villa</span>
+        <p class="price">$2,264,000</p>
+        </div>
+        <h3 class="title">18 New Street Miami, OR 97219</h3>
+        <div class="details">
+          <p>Bedrooms: <b>8</b></p>
+          <p>Bathrooms: <b>6</b></p>
+          <p>Area: <b>565m<sup>2</sup></b></p>
+          <p>Floor: <b>3</b></p>
+          <p>Parking: <b>6 spots</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="assets/property-02.jpg" alt="Property 2">
+      <div class="card-body">
+      <div class="card-top">
+        <span class="badge">Luxury Villa</span>
+        <p class="price">$1,180,000</p></div>
+        <h3 class="title">54 Mid Street Florida, OR 27001</h3>
+        <div class="details">
+          <p>Bedrooms: <b>6</b></p>
+          <p>Bathrooms: <b>6</b></p>
+          <p>Area: <b>465m<sup>2</sup></b></p>
+          <p>Floor: <b>3</b></p>
+          <p>Parking: <b>4 spots</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="assets/property-03.jpg" alt="Property 3">
+      <div class="card-body">
+        <div class="card-top">
+        <span class="badge">Luxury Villa</span>
+        <p class="price">$1,450,000</div>
+        <h3 class="title">26 Old Street Miami, OR 38540</h3>
+        <div class="details">
+          <p>Bedrooms: <b>6</b></p>
+          <p>Bathrooms: <b>4</b></p>
+          <p>Area: <b>225m<sup>2</sup></b></p>
+          <p>Floor: <b>3</b></p>
+          <p>Parking:<b> 10 spots</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="assets/property-04.jpg" alt="Property 4">
+      <div class="card-body">
+        <div class="card-top">
+
+          <span class="badge">Apartment</span>
+          <p class="price">$584,500</p>
+        </div>
+        <h3 class="title">12 New Street Miami, OR 12650</h3>
+        <div class="details">
+          <p>Bedrooms: <b>4</b></p>
+          <p>Bathrooms: <b>2</b></p>
+          <p>Area: <b>185m<sup>2</sup></b></p>
+          <p>Floor: <b>25th</b></p>
+          <p>Parking:<b> 2 cars</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="assets/property-05.jpg" alt="Property 5">
+      <div class="card-body">
+        <div class="card-top">
+  <span class="badge">Penthouse</span>
+  <p class="price">$825,600</p>
+</div>
+        <h3 class="title">34 Beach Street Miami, OR 42680</h3>
+        <div class="details">
+          <p>Bedrooms: <b>4</b></p>
+          <p>Bathrooms: <b>4</b></p>
+          <p>Area: <b>180m<sup>2</sup></b></p>
+          <p>Floor: <b>38th</b></p>
+          <p>Parking: <b>2 cars</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="assets/property-06.jpg" alt="Property 6">
+      <div class="card-body">
+        <div class="card-top">
+          
+          <span class="badge">Modern Condo</span>
+          <p class="price">$450,000</p>
+        </div>
+        <h3 class="title">22 New Street Portland, OR 16540</h3>
+        <div class="details">
+          <p>Bedrooms: <b>2</b></p>
+          <p>Bathrooms: <b>2</b></p>
+          <p>Area: <b>165m<sup>2</sup></b></p>
+          <p>Floor: <b>25th</b></p>
+          <p>Parking: <b>3 cars</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Page Section -->
+<section>
+  <div class="pagesection">
+    <button class="page-btn">1</button>
+    <button class="page-btn" style="background-color: red;">2</button>
+    <button class="page-btn">3</button>
+    <button class="page-btn">>></button>
+</div>
+    </section>
+    <br><br><br><br><br>
+<!-- Footer -->
+<footer style="color: white;background-color: black;width: 100%;text-align: center;height: 75px;padding-top: 25px;">
+  <p>copyright &copy; 2024 Villa Agency company,LTD By Ashwini</p>
+</footer>
+
+
+</body>
+</html>
+

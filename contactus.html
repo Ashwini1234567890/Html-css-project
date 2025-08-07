@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css">
+  <style>
+    .header-container {
+      background-color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      flex-wrap: wrap;
+    }
+
+    .left-section,.right-section {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    label {
+      margin: 0;
+    }
+
+    label:hover {
+      color: rgb(225, 61, 61);
+    }
+    section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: white;
+      margin-top: 10px;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      color: rgb(225, 61, 61);
+    }
+
+    .nav-links a:hover {
+      color: darkblue;
+    }
+    button{
+        border-radius: 50px;
+        border: 2px solid rgb(225, 61, 61);
+        background: none;
+        color: rgb(225, 61, 61);
+        padding: 8px 16px;
+        background-color: lightblue;
+    }
+    button:hover{
+        color:darkblue;
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <!-- Left Section -->
+      <div class="left-section">
+        <label for="email"><i class="fas fa-envelope"></i></label>
+        <input type="email" id="email" name="email" placeholder="example@example.com">
+        <label for="address"><i class="fa-solid fa-map"></i> KPHB Near Metro Station</label>
+      </div>
+
+      <!-- Right Section -->
+      <div class="right-section">
+        <label for="facebook"><i class="fa-brands fa-facebook"></i></label>
+        <label for="twitter"><i class="fa-brands fa-twitter"></i></label>
+        <label for="linkedin"><i class="fa-brands fa-linkedin"></i></label>
+        <label for="instagram"><i class="fa-brands fa-instagram"></i></label>
+      </div>
+    </div>
+  </header>
+  <section>
+    <h1>Villa</h1>
+
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="properties.html">Properties</a>
+      <a href="propertydetails.html">Property Details</a>
+      <a href="contactus.html">Contact Us</a>
+      <button ><i class="fa-solid fa-calendar-days"></i>Schedule a Visit</button>
+    </div>
+  </section>
+  <section>
+    
+  </section>
+  <!-- Footer -->
+<footer style="color: white;background-color: black;width: 100%;text-align: center;height: 75px;padding-top: 25px;">
+  <p>copyright &copy; 2024 Villa Agency company,LTD By Ashwini</p>
+</footer>
+</body>
+</html>

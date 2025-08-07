@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="properties.html">
+  <link rel="stylesheet" href="propertydetails.html">
+  <link rel="stylesheet" href="contactus.html">
+  <style>
+    /*Header Section*/
+    .header-container {
+      background-color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      flex-wrap: wrap;
+    }
+
+    .left-section,.right-section {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    label {
+      margin: 0;
+    }
+
+    label:hover {
+      color: rgb(225, 61, 61);
+    }
+    /* Nav Links*/ 
+    section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: white;
+      margin-top: 10px;
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      color: rgb(225, 61, 61);
+    }
+
+    .nav-links a:hover {
+      color: darkblue;
+    }
+    button{
+        border-radius: 50px;
+        border: 2px solid rgb(225, 61, 61);
+        color:white;
+        padding: 8px 16px;
+        background-color: black;
+    }
+    button:hover{
+        color:darkblue;
+    }
+
+    /* Banner Section*/
+    .headline{
+      position: absolute;
+      top: 45%;
+      left: 30%;
+      text-decoration: none;
+      color: white;
+      font-size: 30px;
+      font-weight: bolder;
+    }
+    .container h2{
+      position: absolute;
+      left: 30%;
+      top: 30%;
+      text-decoration: none;
+      color: black;
+      background-color: white;
+    }
+
+/*Feature Section*/
+  .feature-wrapper {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+  align-items: stretch;
+  padding: 30px 50px;
+  }
+
+
+.feature-wrapper > div {
+  background-color: #fdfdfd;
+  padding: 20px;
+  border-radius: 10px;
+  height: 50%;
+}
+
+.left img {
+  width: 100%;
+  height: 50%;
+  border-radius: 10px;
+  gap: 30px;
+}
+ 
+    .middle {
+      gap: 30px;
+      background-color: #fff;
+      border-radius: 14px;
+      background-color: whitesmoke;
+      padding-left:20px;
+      margin-top: 0px;
+    }
+
+    .middle .card {
+      background-color: #f9f9f9;
+      padding: 20px;
+      border-radius: 12px;
+      height: 50%;
+      margin-bottom: 15px;
+    }
+    .right {
+      gap: 30px;
+      background-color: #fff;
+      border-radius: 14px;
+      background-color: whitesmoke;
+      padding-left:20px;
+    }
+
+    .featureitem {
+      display: flex;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .featureitem img {
+      width: 40px;
+      height: 40px;
+      margin-right: 15px;
+    }
+
+    .featureitem .text p {
+      margin: 0;
+      font-size: 13px;
+      color: #999;
+    }
+
+/*Video Section*/               
+
+.video-section {
+  position: relative;
+  width: 100%;
+  height: 450px;
+}
+
+.video-bg {
+  width: 100%;
+  height: 100%;
+  background-image: url('assets/video-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.video-container {
+  position: absolute;
+  margin-top: 75px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+
+.video-label {
+  color: red;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.video-headline {
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+
+.video-thumb {
+position: relative;
+  max-width: 850px;
+  margin: 50px auto 0;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-top: 300px;
+}
+
+.video-thumb img {
+  width: 85%;
+  display: block;
+}
+
+.play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 36px;
+  background: white;
+  color:black;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  line-height: 60px;
+  text-align: center;
+}
+
+/*Card Section*/
+.stats-section {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  position: relative;
+  background-color: #ffeee8;
+  border-radius: 12px;
+  padding: 30px 20px;
+  width: 300px;
+  text-align: left;
+  font-family: 'Arial', sans-serif;
+}
+
+.stat-circle {
+  width: 40px;
+  height: 40px;
+  background-color: #f24b1a;
+  border-radius: 50%;
+  position: absolute;
+  top: -15px;
+  right: -15px;
+}
+
+/*Best Deal*/
+
+.deal-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  background-color: whitesmoke;
+}
+
+.deal-details {
+  flex: 1;
+}
+
+.deal-label {
+  color: #e74c3c;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.deal-heading {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.deal-left {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px 90px;
+  width: 250px;
+}
+
+.deal-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.deal-item strong {
+  font-weight: bold;
+}
+
+.deal-middle {
+  flex: 1;
+  margin-top: 100px;
+}
+
+.deal-image {
+  width: 100%;
+  border-radius: 10px;
+  height: auto;
+  top: 50px;
+  margin-top: 50px;
+  object-fit: cover;
+  margin-top: 20px;
+}
+
+.deal-info {
+  flex: 1;
+  margin-top: 100px;
+}
+
+.property-types {
+  margin-bottom: 40px;
+}
+
+.type-btn {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  color: #000;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-right: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.type-btn.active {
+  background-color: #ff5722;
+  color: #fff;
+  border: none;
+}
+
+.extra-info .info-title {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.extra-info .info-text {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.visit-button {
+  background-color: #ff5722;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+
+/*Properties*/
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.property-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+  background-color: whitesmoke;
+  flex: 0 1 calc(33.333% - 30px); 
+}
+
+.property-card img {
+  width: 90%;
+  height: 200px;
+  margin-bottom: 10px;
+  padding: 20px 20px;
+  padding-right: 75px;
+  object-fit: cover;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.badge {
+  display: inline-block;
+  background: #ffe5db;
+  color: #ff5722;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.price {
+  color: #e74c3c;
+  font-weight: bold;
+  font-size: 18px;
+  margin: 10px ;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.details {
+  font-size: 13px;
+  color: #555;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.visit-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #000;
+  border: 2px soild black;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+
+
+
+/*Contact Us*/
+.contact-section {
+  position: relative;
+  width: 100%;
+  height: 450px;
+}
+
+.contact-bg {
+  width: 100%;
+  height: 100%;
+  background-image: url('assets/contact-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.contact-container {
+  position: absolute;
+  margin-top: 100px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+
+.contact-label {
+  color: red;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.contact-headline {
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contact-section {
+  padding: 60px 40px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.contact-bg {
+  width: 100%;
+  height: 100%;
+  background-image: url('assets/contact-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* Heading */
+.contact-label {
+  color: #e74c3c;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.contact-headline {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  line-height: 1.4;
+}
+
+/* Contact Main Area */
+.contact-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  margin: 50px 0;
+}
+
+/* Map */
+.contact-map {
+  flex: 1 1 45%;
+  min-height: 350px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Form */
+.contact-form {
+  flex: 1 1 40%;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  width: 100%;
+}
+
+.contact-form button {
+  padding: 12px;
+  background-color: #000;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #444;
+}
+
+/* Contact Cards */
+.contact-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.contact-card {
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+  min-width: 250px;
+}
+
+.icon {
+  font-size: 28px;
+}
+
+.contact-info {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contact-section {
+  background-color: #fff;
+  text-align: center;
+  padding: 0 40px 60px;
+}
+
+/* === Header with Background === */
+.contact-header {
+  background: url('assets/contact-bg.jpg') center center/cover no-repeat;
+  padding: 100px 20px 80px;
+}
+
+.contact-label {
+  color: #e74c3c;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.contact-title {
+  font-size: 36px;
+  color: #fff;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+/* === Main Flex Area: Map + Form === */
+.contact-main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: -80px;
+}
+
+.contact-map {
+  flex: 1 1 45%;
+  min-height: 350px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form {
+  flex: 1 1 40%;
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  padding: 14px;
+  font-size: 14px;
+  background-color: #000;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #333;
+}
+
+/* === Bottom Cards === */
+.contact-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.contact-card {
+  background: #fff;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 250px;
+}
+
+.icon {
+  font-size: 28px;
+  color: #ff5722;
+}
+
+.contact-info {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+
+
+
+  </style>
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <div class="header-container">
+      <!-- Left Section -->
+      <div class="left-section">
+        <label for="email"><i class="fas fa-envelope"></i></label>
+        <input type="email" id="email" name="email" placeholder="example@example.com">
+        <label for="address"><i class="fa-solid fa-map"></i> KPHB Near Metro Station</label>
+      </div>
+
+      <!-- Right Section -->
+      <div class="right-section">
+        <label for="facebook"><i class="fa-brands fa-facebook"></i></label>
+        <label for="twitter"><i class="fa-brands fa-twitter"></i></label>
+        <label for="linkedin"><i class="fa-brands fa-linkedin"></i></label>
+        <label for="instagram"><i class="fa-brands fa-instagram"></i></label>
+      </div>
+    </div>
+  </header>
+  
+    <!-- Nav Links -->
+     <section>
+    <h1>Villa</h1>
+
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="properties.html">Properties</a>
+      <a href="propertydetails.html">Property Details</a>
+      <a href="contactus.html">Contact Us</a>
+      <button ><i class="fa-solid fa-calendar-days"></i>Schedule a Visit</button>
+    </div>
+  </section>
+<!-- Banner Section -->
+  <section>
+    <div class="container">
+      <h2>Toronta,<i style="color:red">Canada</i></h2>
+      <div class="headline">
+        HURRY!<br>
+        GET THE BEST<br>
+        VILLA FOR YOU
+      </div>
+        <img class="banner" src="assets/banner-01.jpg"alt="banner" style="width: 1500px;height:350px;padding-right: 10px;">
+
+       </div>
+       </section>
+       <!-- Feature Section -->
+       <section class="feature-wrapper">
+        <div class="left"><img src="assets/featured.jpg" alt="featured" style="width: 200px; height: 350px; justify-content: center; padding-left: 10%;">
+        </div>
+        <div class="middle">
+          <h2 style="color: red; right: auto;">FEATURED</h2>
+      <h1>Best Appartment<br>& Sea View</h1>
+      <div class="card">
+      <p><span style="color:red;">Best useful links ?</span></p>
+      <p>Lorem, ipsum dolor sit 
+      recusandae perspiciatis rem magnam?</p>
+      <hr>
+      <p><strong>How does this work ?</strong></p>
+      <hr>
+      <p><strong>Why is Villa Agency the best ?</strong></p>
+      </div>
+    </div>
+    <div class="right">
+      <div class="featureitem">
+        <br>
+        <img src="assets/info-icon-01.png" alt="sqfeet">
+        <div class="text">
+          <p><b>250 m2</b></p>
+          <p>Total Flat Space</p>
+        </div>
+      </div>
+      <hr>
+      <div class="featureitem">
+        <br>
+        <img src="assets/info-icon-02.png" alt="contract">
+        <div class="text">
+          <p><b>Contract</b></p>
+          <p>Contract Ready</p>
+        </div>
+      </div>
+      <hr>
+      <div class="featureitem">
+        <br>
+        <img src="assets/info-icon-03.png" alt="payment">
+        <div class="text">
+          <p><b>Payment</b></p>
+          <p>Payment Process</p>
+        </div>
+      </div>
+      <hr>
+      <div class="featureitem">
+        <br>
+        <img src="assets/info-icon-04.png" alt="security">
+        <div class="text">
+          <p><b>Security</b></p>
+          <p>24/7 Under Control</p>
+        </div>
+            </div>
+    </div>
+       </section>
+  <!-- Video Section -->
+
+<section class="video-section">
+  <div class="video-bg">
+    <div class="video-container">
+      <h2 class="video-label">Video View</h2>
+      <div class="video-headline">
+        Get Closer View &<br>
+        And Different Building
+      </div>
+    </div>
+    <div class="video-thumb">
+      <img src="assets/video-frame.jpg" alt="Living Room">
+      <div class="play">&#9658;</div>
+    </div>
+  </div>
+  </section>
+  <br><br>
+  <br><br><br><br><br><br><br><br><br><br><br>
+  <!-- Card Section -->
+
+<section class="stats-section">
+  <div class="stat-card">
+    <div class="stat-circle"></div>
+    <p style=" font-size: 32px;font-weight: bold; color: #f24b1a;margin-bottom: 5px;">34 
+    <strong style=" font-size: 15px;color: #222;font-weight: 500;margin-top: 40px;line-height: 1.4; padding: 95px;">Buildings</strong><br>
+     <strong style=" font-size: 15px;color: #222;font-weight: 500;margin-top: 10px;line-height: 1.4 ;padding: 104px;"> Finished Now</strong> </p>
+  </div>
+
+  <div class="stat-card">
+    <div class="stat-circle"></div>
+    <p style=" font-size: 32px;font-weight: bold;color: #f24b1a;margin-bottom: 5px;">12 
+  <strong style=" font-size: 15px;color: #222;margin-top: 50px;font-weight: 500;padding: 105px;line-height: 1.4;">Years</strong><br>
+  <strong style=" font-size: 15px;color: #222;margin-top: 10px;font-weight: 500;padding: 105px;line-height: 1.4;padding-left: 130px;"> Experience</strong> </p>
+  </div>
+
+  <div class="stat-card">
+    <div class="stat-circle"></div>
+<p style=" font-size: 32px;font-weight: bold;color: #f24b1a;margin-bottom: 5px;">24 
+  <strong style=" font-size: 15px;color: #222;margin-top: 40px;font-weight: 500;padding: 95px;line-height: 1.4;">Awards</strong><br>
+  <strong style=" font-size: 15px;color: #222;margin-top: 10px;font-weight: 500;padding: 115px;line-height: 1.4;"> Won 2024</strong> </p>
+  </div>
+</section>
+
+
+
+<!--Best Deal  -->
+<section class="deal-wrapper">
+    <div class="deal-details">
+      <p class="deal-label"> BEST DEAL</p>
+      <h1 class="deal-heading">Find Your Best Deal<br />Right Now!</h1>
+      <div class="deal-left">
+        <div class="deal-item"><span>Total Flat Space</span><strong>185 m<sup>2</sup></strong></div><hr>
+        <div class="deal-item"><span>Floor Number</span><strong>26th</strong></div><hr>
+        <div class="deal-item"><span>Number of Rooms</span><strong>4</strong></div><hr>
+        <div class="deal-item"><span>Parking Available</span><strong>Yes</strong></div><hr>
+        <div class="deal-item"><span>Payment Process</span><strong>Bank</strong></div><hr>
+      </div>
+    </div>
+
+    <div class="deal-middle">
+      <img src="assets/property-05.jpg" alt="Property" class="deal-image" />
+    </div>
+
+    <div class="deal-info">
+      <div class="property-types">
+        <button class="type-btn active">Apartment</button>
+        <button class="type-btn" style="background-color: black;color: white;">Villa House</button>
+        <button class="type-btn" style="background-color: black; color: white;">Penthouse</button>
+      </div>
+      <div class="extra-info">
+        <h4 class="info-title">Extra Info About Property</h4>
+        <p class="info-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, do eiusmod tempor pack incididunt ut labore et dolore magna aliqua quised ipsum suspendisse.</p>
+        <p calss="info-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione iure repellendus minima dolor! Odit explicabo iure sapiente ducimus quo fugit eveniet accusantium ipsum, qui facilis provident omnis nemo praesentium nulla.</p>
+        <p class="info-text">When you need best websites, you can simply type XYZ in any search engine website. In addition, you can type XYZ Portfolio, XYZ One Page Layouts, etc.</p>
+        <button class="visit-button"><i class="fa-solid fa-calendar-days"></i>   Schedule a visit</button>
+      </div>
+    </div>
+</section>
+
+<!-- Properties Section -->
+<p  style="color: #e74c3c; font-weight: bold; margin-bottom: 10px;padding-left: 10px;">PROPERTIES</p>
+  <h1 style="font-size: 32px; margin-bottom: 40px;padding-left: 10px;">
+    We Provide The Best<br>Property You Like
+  </h1>
+
+
+
+  <section class="property-grid" style="text-align: center;">
+  <div class="cards-container">
+    <div class="property-card">
+      <img src="assets/property-01.jpg" alt="Property 1">
+      <div class="card-body">
+        <div class="card-top">
+        <span class="badge">Luxury Villa</span>
+        <p class="price">$2,264,000</p>
+        </div>
+        <h3 class="title">18 New Street Miami, OR 97219</h3>
+        <div class="details">
+          <p>Bedrooms: <b>8</b></p>
+          <p>Bathrooms: <b>6</b></p>
+          <p>Area: <b>565m<sup>2</sup></b></p>
+          <p>Floor: <b>3</b></p>
+          <p>Parking: <b>6 spots</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="assets/property-02.jpg" alt="Property 2">
+      <div class="card-body">
+      <div class="card-top">
+        <span class="badge">Luxury Villa</span>
+        <p class="price">$1,180,000</p></div>
+        <h3 class="title">54 Mid Street Florida, OR 27001</h3>
+        <div class="details">
+          <p>Bedrooms: <b>6</b></p>
+          <p>Bathrooms: <b>6</b></p>
+          <p>Area: <b>465m<sup>2</sup></b></p>
+          <p>Floor: <b>3</b></p>
+          <p>Parking: <b>4 spots</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="assets/property-03.jpg" alt="Property 3">
+      <div class="card-body">
+        <div class="card-top">
+        <span class="badge">Luxury Villa</span>
+        <p class="price">$1,450,000</div>
+        <h3 class="title">26 Old Street Miami, OR 38540</h3>
+        <div class="details">
+          <p>Bedrooms: <b>6</b></p>
+          <p>Bathrooms: <b>4</b></p>
+          <p>Area: <b>225m<sup>2</sup></b></p>
+          <p>Floor: <b>3</b></p>
+          <p>Parking:<b> 10 spots</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="assets/property-04.jpg" alt="Property 4">
+      <div class="card-body">
+        <div class="card-top">
+
+          <span class="badge">Apartment</span>
+          <p class="price">$584,500</p>
+        </div>
+        <h3 class="title">12 New Street Miami, OR 12650</h3>
+        <div class="details">
+          <p>Bedrooms: <b>4</b></p>
+          <p>Bathrooms: <b>2</b></p>
+          <p>Area: <b>185m<sup>2</sup></b></p>
+          <p>Floor: <b>25th</b></p>
+          <p>Parking:<b> 2 cars</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="assets/property-05.jpg" alt="Property 5">
+      <div class="card-body">
+        <div class="card-top">
+  <span class="badge">Penthouse</span>
+  <p class="price">$825,600</p>
+</div>
+        <h3 class="title">34 Beach Street Miami, OR 42680</h3>
+        <div class="details">
+          <p>Bedrooms: <b>4</b></p>
+          <p>Bathrooms: <b>4</b></p>
+          <p>Area: <b>180m<sup>2</sup></b></p>
+          <p>Floor: <b>38th</b></p>
+          <p>Parking: <b>2 cars</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+
+    <div class="property-card">
+      <img src="assets/property-06.jpg" alt="Property 6">
+      <div class="card-body">
+        <div class="card-top">
+          
+          <span class="badge">Modern Condo</span>
+          <p class="price">$450,000</p>
+        </div>
+        <h3 class="title">22 New Street Portland, OR 16540</h3>
+        <div class="details">
+          <p>Bedrooms: <b>2</b></p>
+          <p>Bathrooms: <b>2</b></p>
+          <p>Area: <b>165m<sup>2</sup></b></p>
+          <p>Floor: <b>25th</b></p>
+          <p>Parking: <b>3 cars</b></p>
+        </div>
+        <button class="visit-btn">Schedule a visit</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Contact Us -->
+ <section class="contact-section">
+
+   <div class="contact-bg">
+   <div class="contact-container">
+      <h2 class="contact-label">Contact Us</h2>
+      <div class="contact-headline">
+        Get In Touch &<br>
+        With Us
+      </div>
+    </div>
+  </div>
+  <div class="contact-main">
+  <div class="contact-map">
+    <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3581.982278502071!2d-80.12581912402518!3d26.025955577181308!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9ac6a169eab0f%3A0x84df4428ae398f7e!2sHollywood%20Beach!5e0!3m2!1sen!2sin!4v1691077512345"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+  </div>
+  <form class="contact-form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="text" placeholder="Subject" required>
+        <textarea placeholder="Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+    <div class="contact-cards">
+    <div class="contact-card">
+      <span class="icon">📞</span>
+      <div>
+        <p class="contact-info">010-020-0340</p>
+        <small>Phone Number</small>
+      </div>
+    </div>
+
+    <div class="contact-card">
+      <span class="icon">✉️</span>
+      <div>
+        <p class="contact-info">info@villa.co</p>
+        <small>Business Email</small>
+      </div>
+    </div>
+  </div>
+
+
+  </section>
+
+
+
+
+
+
+
+
+
+  <section class="contact-section">
+    
+    <!-- Background Header with Text -->
+    <div class="contact-header">
+      <p class="contact-label">| CONTACT US</p>
+      <h1 class="contact-title">Get In Touch With<br>Our Agents</h1>
+    </div>
+
+    <!-- Map and Form -->
+    <div class="contact-main">
+      <!-- Left: Map -->
+      <div class="contact-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3581.982278502071!2d-80.12581912402518!3d26.025955577181308!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9ac6a169eab0f%3A0x84df4428ae398f7e!2sHollywood%20Beach!5e0!3m2!1sen!2sin!4v1691077512345"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+
+      <!-- Right: Form -->
+      <form class="contact-form">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="text" placeholder="Subject" required>
+        <textarea rows="4" placeholder="Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Bottom Contact Info Cards -->
+    <div class="contact-cards">
+      <div class="contact-card">
+        <span class="icon">📞</span>
+        <div>
+          <p class="contact-info">010-020-0340</p>
+          <small>Phone Number</small>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <span class="icon">✉️</span>
+        <div>
+          <p class="contact-info">info@villa.co</p>
+          <small>Business Email</small>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+   
+
+
+
+<!-- Footer -->
+<footer style="color: white;background-color: black;width: 100%;text-align: center;height: 75px;padding-top: 25px;">
+  <p>copyright &copy; 2024 Villa Agency company,LTD By Ashwini</p>
+</footer>
+
+
+
+
+  
+
+</body>
+</html>
